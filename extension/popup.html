@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=320" />
+  <title>Twitch 2K Unlocker</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="icons/icon48.png" alt="" class="logo" />
+      <h1>Twitch 2K Unlocker</h1>
+    </div>
+
+    <div class="status-bar">
+      <span id="status" class="status inactive" role="status" aria-live="polite">Disabled</span>
+    </div>
+
+    <div class="control-group">
+      <div class="toggle-row">
+        <label for="toggle">Enable bypass</label>
+        <label class="switch">
+          <input type="checkbox" id="toggle" />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </div>
+
+    <div class="control-group">
+      <label for="proxy-url" class="input-label">Relay URL</label>
+      <div class="input-row">
+        <input
+          type="url"
+          id="proxy-url"
+          placeholder="https://your-relay.vercel.app"
+          spellcheck="false"
+          autocomplete="off"
+        />
+        <button type="button" id="test-btn" class="test-btn">Test</button>
+      </div>
+      <p id="url-feedback" class="feedback" hidden></p>
+      <p class="hint">
+        Deploy your own free relay on Vercel using the
+        <a href="#" id="setup-link">setup guide</a>, then paste your Production URL here.
+      </p>
+    </div>
+
+    <div class="info-card">
+      <p>
+        Routes only playback token &amp; playlist metadata (~2 KB) through your relay.
+        Live and VOD video streams download directly from Twitch.
+      </p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>

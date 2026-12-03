@@ -1,0 +1,10 @@
+{
+  "name": "twitch-2k-vercel-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal fixed-region Vercel Function relay for Twitch 2K Quality Unlocker",
+  "scripts": {
+    "test": "node --test test/relay.test.mjs"
+  }
+}
